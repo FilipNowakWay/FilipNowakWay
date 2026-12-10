@@ -1,13 +1,12 @@
 <h1 align="center">Hi there, I'm Filip 👋</h1>
-<h3 align="center">Aspiring front-end developer · JavaScript · learning with The Odin Project</h3>
+<h3 align="center">Aspiring full-stack developer · JavaScript · learning with The Odin Project</h3>
 
 ---
 
 ### 👨‍💻 About me
 
 - 🌱 I'm learning web development through [The Odin Project](https://www.theodinproject.com/) (Full Stack JavaScript path).
-- 🔭 Right now: computer science basics in JavaScript (recursion, linked lists, hash maps, trees, Big O).
-- 🎯 Looking for a **front-end / JavaScript internship or junior role** from January 2027 (Poland or remote).
+- 🎯 Looking for a **full-stack or back-end internship or junior role** (back end preferred) from January 2027 (Poland or remote).
 - 🧪 I build small projects from a blank file and test my logic with Jest.
 
 ---
@@ -16,6 +15,9 @@
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white" />
   <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat&logo=webpack&logoColor=black" />
@@ -27,7 +29,7 @@
   <img src="https://img.shields.io/badge/Neovim-57A143?style=flat&logo=neovim&logoColor=white" />
 </p>
 
-**Next on my path:** TypeScript → React → Node.js
+**Next on my path:** TypeScript
 
 ---
 
